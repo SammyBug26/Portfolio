@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      media="screen"
+      href="css/styles.min.css"
+    />
+    <link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+/>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Spline+Sans:wght@300;500&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <div id="headerWrapper">
+      <header>
+<img src="images/architecturelogo.png" alt="logo"
+            srcset="images/architecturelogo.png 1x,
+            images/architecturelogo2x.png 2x,
+            images/architecturelogo3x.png 3x"
+            >  
+                    <span>Portfolio</span>
+      </header>
+    </div>
+    <!-- end header wrapper -->
+
+    <div id="navWrapper">
+      <nav>
+        <ul>
+          <li class="active">
+            <a href="#one"
+              ><img src="images/iconmonstr-christmas-9.svg" alt="" />
+              <span>Christmas</span></a
+            >
+          </li>
+          <li>
+            <a href="#two"
+              ><img src="images/iconmonstr-cat-7.svg" alt="" /><span
+                >Pets</span
+              ></a>
+          </li>
+          <li>
+            <a href="#three"
+              ><img src="images/iconmonstr-coffee-10.svg" alt="" />
+              <span>Coffee</span></a>
+          </li>
+          <li>
+            <a href="#four"
+              ><img src="images/iconmonstr-gamepad-17.svg" alt="" />
+              <span>Video Games</span></a
+            >
+          </li>
+          <li>
+            <a href="#five"
+              ><img src="images/iconmonstr-school-21.svg" alt="" />
+              <span>School</span></a
+            >
+          </li>
+        </ul>
+      </nav>
+    </div>
+    <!-- end nav wrapper -->
+
+    <div id="mainWrapper">
+      <main>
+        <section id="one">
+          <h1>Christmas</h1>
+          <h3>
+            Christmas is my favorite holiday of the year with all the beautiful
+            twinkle lights and everyone spending time together
+          </h3>
+          <div class="xmas">
+            <img src="images/bulbtree.webp" alt="" />
+            <img src="images/xmastree.webp" alt="" />
+          </div>
+        </section>
+
+        <section id="two">
+          <h1>Pets</h1>
+          <h2>My pets names are Shorty, Ellie, and Coraline</h2>
+  <div class="swiper mySwiper">
+    <div class="swiper-wrapper">
+
+      <div class="swiper-slide">
+        <img src="images/shorty.webp" alt="Image 1">
+      </div>
+
+      <div class="swiper-slide">
+        <img src="images/ellie.webp" alt="Image 2">
+      </div>
+
+      <div class="swiper-slide">
+        <img src="images/cora.webp" alt="Image 3">
+      </div>
+
+  <!-- Optional controls -->
+  <div class="swiper-pagination"></div>
+</div>
+        </section>
+        <section id="three" class="coffee-grid">
+          
+          
+          <div class="coffee-content">
+            <h1 class="coffee-title">Order some coffee</h1>
+            <form id="coffee-form">
+
+              <!-- Coffee Type -->
+              <label for="coffee-type">Coffee Type</label>
+              <select id="coffee-type" name="coffeeType" required>
+                <option value="">-- Select a coffee --</option>
+                <option value="latte">Latte</option>
+                <option value="cappuccino">Cappuccino</option>
+                <option value="americano">Americano</option>
+                <option value="espresso">Espresso</option>
+                <option value="mocha">Mocha</option>
+                <option value="coldbrew">Cold Brew</option>
+                <option value="frappe">Frappe</option>
+              </select>
+
+              <!-- Size -->
+              <fieldset>
+                <legend>Size</legend>
+                <label
+                  ><input type="radio" name="size" value="small" required />
+                  Small</label
+                >
+                <label
+                  ><input type="radio" name="size" value="medium" />
+                  Medium</label
+                >
+                <label
+                  ><input type="radio" name="size" value="large" /> Large</label
+                >
+              </fieldset>
+
+              <!-- Milk Options -->
+              <label for="milk">Milk Preference</label>
+              <select id="milk" name="milk">
+                <option value="whole">Whole Milk</option>
+                <option value="2percent">2% Milk</option>
+                <option value="skim">Skim Milk</option>
+                <option value="almond">Almond Milk</option>
+                <option value="oat">Oat Milk</option>
+                <option value="soy">Soy Milk</option>
+                <option value="none">No Milk</option>
+              </select>
+
+              <!-- Sweetener -->
+              <fieldset>
+                <legend>Sweetener</legend>
+                <label
+                  ><input type="checkbox" name="sweetener" value="sugar" />
+                  Sugar</label
+                >
+                <label
+                  ><input type="checkbox" name="sweetener" value="honey" />
+                  Honey</label
+                >
+                <label
+                  ><input type="checkbox" name="sweetener" value="stevia" />
+                  Stevia</label
+                >
+                <label
+                  ><input type="checkbox" name="sweetener" value="none" /> No
+                  Sweetener</label
+                >
+              </fieldset>
+
+              <!-- Extras -->
+              <fieldset>
+                <legend>Extras</legend>
+                <label
+                  ><input type="checkbox" name="extras" value="whipped-cream" />
+                  Whipped Cream</label
+                >
+                <label
+                  ><input type="checkbox" name="extras" value="vanilla" />
+                  Vanilla Syrup</label
+                >
+                <label
+                  ><input type="checkbox" name="extras" value="caramel" />
+                  Caramel Syrup</label
+                >
+                <label
+                  ><input type="checkbox" name="extras" value="cinnamon" />
+                  Cinnamon</label
+                >
+              </fieldset>
+
+              <!-- Name -->
+              <label for="name">Your Name</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Your name"
+                required
+              />
+
+              <!-- Submit -->
+              <button type="button">Enter Order</button>
+            </form>
+          </div>
+
+        </section>
+        <section id="four">
+          <h1>My Favorite Video Games</h1>
+          <div class="games">
+          <img src="images/zelda.webp" alt="">
+          <h3>The Legend of Zelda: Twilight Princess</h3>
+          <p></p>
+          </div>
+          <div class="games">
+          <img src="images/acnh.webp" alt="">
+          <h3>Animal Crossing: New Horizons</h3>
+          <p></p>
+          </div>
+          <div class="games">
+          <img src="images/hogwarts.webp" alt="">
+          <h3>Hogwarts Legacy</h3>
+          <p></p>
+          </div>
+          <div class="games">
+          <img src="images/mario.webp" alt="">
+          <h3>Super Mario Sunshine</h3>
+          <p></p>
+          </div>
+        </section>
+        <section id="five">
+          <h1>School</h1>
+          <h2>My Previous Assignments</h2>
+
+  <div class="assignment-buttons">
+    <a href="https://sammybug26.github.io/Diner/" class="btn">Lukes Diner</a>
+    <a href="https://sammybug26.github.io/xmobile/" class="btn">Line Mobile</a>
+    <a href="https://sammybug26.github.io/hotel/" class="btn">Explore With Us Hotel</a>
+    <a href="https://sammybug26.github.io/university/" class="btn">Cool Kid University </a>
+    <a href="https://sammybug26.github.io/Tech-Conference/" class="btn">Tech Conference</a>
+    <a href="https://sammybug26.github.io/The-Architecture-Company/" class="btn">The Architecture Company</a>
+    <a href="https://sammybug26.github.io/Auto-Dealer/" class="btn">Sam's Auto Dealer and Shop</a>
+    <a href="https://sammybug26.github.io/landscape/" class="btn">Landscaping Company</a>
+  </div>
+        </section>
+      </main>
+    </div>
+    <!-- end main wrapper -->
+
+    <div id="footerWrapper">
+      <footer>
+        <p>
+          Copyright &copy; 2025 Samantha Stidd. All rights reserved.
+          <a href="#">Privacy Policy</a> | <a href="#">Terms of Use</a> |
+          <a href="#">Clients</a>
+        </p>
+        <a href="#"><img src="images/iconmonstr-amazon-5.svg" alt="" /></a>
+        <a href="#"><img src="images/iconmonstr-github-5.svg" alt="" /></a>
+        <a href="#"><img src="images/iconmonstr-snapchat-5.svg" alt="" /></a>
+        <a href="#"><img src="images/iconmonstr-pinterest-5.svg" alt="" /></a>
+      </footer>
+    </div>
+    <!-- end footer wrapper -->
+     <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <script src="js/scripts.js"></script>
+  </body>
+</html>

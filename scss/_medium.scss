@@ -1,0 +1,60 @@
+/* NAVIGATION STUFF GOES HERE  */
+nav {
+
+   ul {
+
+        a {
+        img {
+            display: none;
+        }
+        span {
+            display: block;
+        }
+    }
+   }
+    
+}
+main {
+  section {
+    height: 100vh;
+    //border: 1px solid $greyColor;
+    padding: 20px;
+    h1, h3 {padding-top: 1vh;
+        padding-left:20px ;}
+  }
+  #one {
+    background-color: $primaryColor;
+    height: 100vh;
+    div.xmas {
+        display: flex;
+        flex-direction: row;
+        gap: 1rem;
+
+        img{
+            display: block;
+            width: 50%;
+            height: 80vh;
+    }}
+  }
+  #two {
+    .swiper {
+  height: 80vh;
+
+}
+  }
+  #three {
+
+
+  }
+  #four {
+    grid-template-columns: 1fr 1fr;
+  grid-auto-rows: auto;
+
+  h1 {
+    grid-column: 1 / -1; // span both columns
+  }
+  }
+  #five {
+
+  }
+} // end main
